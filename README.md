@@ -39,33 +39,27 @@ README.md           交付说明
 
 ---
 
-## 快速开始
+## 怎么用
 
-### 安装（有 skills 目录的 agent）
+### 能干什么
 
-```bash
-# 方案一：直接拷贝
-cp -r explore-uncanny ~/.claude/skills/          # Claude Code
-cp -r explore-uncanny ~/.openclaw/skills/        # OpenClaw
-cp -r explore-uncanny <项目>/.codex/skills/       # Codex
+- 给一句选题，产出一套「伪纪实探险 × 怪诞巨物」竖版图文：故事线、分镜、每帧提示词、出图、字幕、封面
+- 固定三幕七拍骨架和怪诞语法规则，题材、主角、世界观每次都换
+- 两种子类型：宗教/民俗怪诞、寻亲悬疑 × 科幻巨构
 
-# 方案二：从 SkillHub 装
-skillhub install explore-uncanny --dir ~/.openclaw/skills
-```
+### 怎么用
 
-装完**重开会话**让 skill 注册。
+1. **安装**：把 explore-uncanny 拷进 Agent 的 skills 目录（`~/.claude/skills/`、`~/.openclaw/skills/`、`<项目>/.codex/skills/`），装完重开会话让 skill 注册。
+2. **给选题**：一句题材即可，例如「废弃气象站」。
+3. **收成果**：选题卡、故事线、分镜表、提示词全套、渲染命令与成品图。
 
-### 用
+没有 skills 目录的 Agent：把 `SKILL.md` + `references/01_方法论骨架.md` + `references/04_提示词拼装.md` 三份整段贴进对话当系统提示。
 
-对 agent 说：
+### 这样对 AI 说
 
 > 按 explore-uncanny 做个「废弃气象站」题材的探险怪诞图文，直接出图。
 
 或点名：`/explore-uncanny`
-
-### 没有 skills 目录的 agent
-
-把 `SKILL.md` + `references/01_方法论骨架.md` + `references/04_提示词拼装.md` 三份整段贴进对话当系统提示。
 
 ---
 
