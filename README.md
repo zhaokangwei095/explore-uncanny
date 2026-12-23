@@ -57,7 +57,7 @@ README.md           交付说明
 
 ### 怎么用
 
-1. **安装**：把 explore-uncanny 拷进 Agent 的 skills 目录（`~/.claude/skills/`、`~/.openclaw/skills/`、`<项目>/.codex/skills/`），装完重开会话让 skill 注册。
+1. **安装**：把 explore-uncanny 拷进 Agent 的 skills 目录，装完重开会话让 skill 注册。
 2. **给选题**：一句题材即可，例如「废弃气象站」。
 3. **收成果**：选题卡、故事线、分镜表、提示词全套、渲染命令与成品图。
 
